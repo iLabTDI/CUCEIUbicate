@@ -1,3 +1,5 @@
+import 'react-native/Libraries/Core/InitializeCore';
+import 'react-native-url-polyfill/auto';
 import 'react-native-gesture-handler';
 import React, { useState, useEffect } from "react";
 import { StatusBar, Platform, View, Dimensions, StyleSheet, LogBox } from "react-native";
