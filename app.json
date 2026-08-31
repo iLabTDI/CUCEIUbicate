@@ -11,7 +11,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#FFFFFF"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "yairhdz24",
@@ -26,19 +28,27 @@
         "foregroundImage": "./assets/images/icono.png",
         "backgroundColor": "#FFFFFF"
       },
-      "permissions": ["READ_EXTERNAL_STORAGE", "WRITE_EXTERNAL_STORAGE"],
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
       "usesCleartextTraffic": true
     },
     "plugins": [
       "expo-secure-store",
       "expo-video",
-      ["./plugins/withRemovePermissions", ["android.permission.RECORD_AUDIO"]],
+      [
+        "./plugins/withRemovePermissions",
+        [
+          "android.permission.RECORD_AUDIO"
+        ]
+      ],
       [
         "expo-build-properties",
         {
           "android": {
-            "compileSdkVersion": 35,
-            "targetSdkVersion": 35,
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 36,
             "minSdkVersion": 24
           }
         }
@@ -46,8 +56,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "08a561e4-8d60-47af-b4b6-f830296c28e8"
+        "projectId": "a8cc8e32-f599-44c4-89e6-e3c68138e915"
       }
-    }
+    },
+    "owner": "cholico"
   }
 }
