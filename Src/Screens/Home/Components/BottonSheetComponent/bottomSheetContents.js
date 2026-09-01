@@ -544,17 +544,17 @@ export const bottomSheetContents = {
     description:
       "La Biblioteca CUCEI ofrece espacios de estudio y coworking. En el segundo piso se encuentra el Programa de Intercambios y una papelería para apoyo estudiantil.",
   },
-  "Entrada Revolucion": {
-    name: "Entrada Revolucion",
+  "Entrada y Salida Revolucion": {
+    name: "Entrada y Salida Revolucion",
     classrooms: "",
     "relevant-places": ["-"],
     bathrooms: ["-"],
     "images-path": [require("./Modulos/Entradas/Entrada-Revolucion1.png")],
     description:
-      "La entrada por Revolución es una de las más concurridas por los estudiantes, ya que es la entrada principal al campus.",
+      "La entrada por Revolución es una de las más concurridas por los estudiantes, ya que es la entrada principal al campus. Ademas ahí se supervisa y se lleva un control tanto de entradas como de salidas de personas y veiculos.",
   },
-  "Entrada Olimpica": {
-    name: "Entrada Olimpica",
+  "Entrada y Salida Olimpica": {
+    name: "Entrada y Salida Olimpica",
     classrooms: "",
     "relevant-places": ["-"],
     bathrooms: ["-"],
@@ -562,10 +562,10 @@ export const bottomSheetContents = {
       require("./Modulos/Entradas/Entrada-Olimpica1.png"),
     ],
     description:
-      "La entrada por Olimpica es una de las menos concurridas por los estudiantes, ya que es la entrada tracera al campus.",
+      "La entrada por Olimpica es una de las menos concurridas por los estudiantes, ya que es la entrada tracera al campus. Ademas ahí se supervisa y se lleva un control tanto de entradas como de salidas de personas y veiculos.",
   },
-  "Entrada Boulevard": {
-    name: "Entrada Boulevard",
+  "Entrada y Salida Boulevard": {
+    name: "Entrada y Salida Boulevard",
     classrooms: "",
     "relevant-places": ["-"],
     bathrooms: ["-"],
@@ -573,7 +573,7 @@ export const bottomSheetContents = {
       require("./Modulos/Entradas/Entrada-Boulevard1.png"),
     ],
     description:
-      "La entrada por Boulevard es una de las mas concurridas por los estudiantes, ya que es la entrada tracera al campus.",
+      "La entrada por Boulevard es una de las mas concurridas por los estudiantes, ya que es la entrada tracera al campus. Ademas ahí se supervisa y se lleva un control tanto de entradas como de salidas de personas y veiculos.",
   },
   JOBS: {
     name: "JOBS",
@@ -756,7 +756,7 @@ export const bottomSheetContents = {
       require("./Modulos/Comida/Comida_x.png"),
     ],
     description:
-      "El área de comida ofrece diversos puestos para consumir alimentos y bebidas.",
+      "El área de comida ofrece diversos puestos horario es de 07:00am a 05:00pm para consumir alimentos y bebidas.",
   },
   // ---------------------------------------
   "Coliseo Olimpico": {
@@ -964,11 +964,48 @@ export const bottomSheetContents = {
       "Lonaria",
       "Mesas con sombrilla"
     ],
-
     bathrooms: ["Sanitarios cercanos en el modulo 'Y' y 'Z2'. "],
     "images-path": [
       //require("./Modulos/CDU/Cancha_De_Futbol_4.png")
     ],
-    description: "Normalmente usado para fotografias de eventos como lo es la titulacion"
+    description: "Letras Grandes de CUCEI"
+  },
+      "Proteccion Civil": {
+    name: "Proteccion Civil",
+    //classrooms: "",
+    "relevant-places": [
+      "Lonaria",
+      "Mesas con sombrilla"
+    ],
+    bathrooms: ["Sanitarios cercanos en el modulo 'Y' y 'Z2'. "],
+    "images-path": [
+      //require("./Modulos/CDU/Cancha_De_Futbol_4.png")
+    ],
+    description: "Servicios de proteccion civil"
+  },
+      "Papeleria Modulo N": {
+    name: "Papeleria Modulo N",
+    //classrooms: "",
+    "relevant-places": [
+
+    ],
+    bathrooms: [""],
+    "images-path": [
+      //require("./Modulos/CDU/Cancha_De_Futbol_4.png")
+    ],
+    description: "Servicios de papeleria (Impresion, copias, Venta de Utiles, E.T.C)"
+  },
+      "Papeleria Modulo U": {
+    name: "Papeleria Modulo U",
+    //classrooms: "",
+    "relevant-places": [
+      "Uficinas de Jobs",
+      "Tienda de Alimentos"
+    ],
+    bathrooms: [""],
+    "images-path": [
+      //require("./Modulos/CDU/Cancha_De_Futbol_4.png")
+    ],
+    description: "Servicios de papeleria (Impresion, copias, Venta de Utiles, E.T.C)"
   }
 };
